@@ -1,6 +1,6 @@
 {
   "name": "@bit-tasks/tag-export",
-  "version": "4.0.1",
+  "version": "5.0.0",
   "description": "",
   "main": "dist/index.js",
   "scripts": {
@@ -12,6 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@actions/artifact": "^2.1.11",
     "@actions/core": "^1.10.0",
     "@actions/exec": "^1.1.1",
     "@actions/github": "^5.1.1",

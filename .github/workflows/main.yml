@@ -19,9 +19,9 @@ jobs:
       GIT_USER_EMAIL: ${{ secrets.GIT_USER_EMAIL }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Initialize Bit
-        uses: bit-tasks/init@v3
+        uses: bit-tasks/init@v4
         with:
           ws-dir: "test-data"
       - name: Bit Tag and Export

@@ -7,6 +7,10 @@ inputs:
   ws-dir:
     description: "Workspace json file directory path"
     required: false
+  upload-bit-log:
+    description: "Upload Bit debug log as a GitHub Actions artifact"
+    required: false
+    default: 'false'
   build:
     description: "Build the components"
     required: false
@@ -31,5 +35,5 @@ inputs:
     description: "Increment by"
     required: false
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
