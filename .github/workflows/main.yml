@@ -25,6 +25,6 @@ jobs:
         with:
           ws-dir: "test-data"
       - name: Bit Tag and Export
-        uses: bit-tasks/tag-export@main
+        uses: bit-tasks/tag-export@v5
         with:
           build: true
